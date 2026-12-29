@@ -16,7 +16,7 @@ document.addEventListener("DOMContentLoaded", function () {
     if (typingRole) {
 
         const roles = [
-            "Junior Structural BIM Engineer",
+            "Structural BIM Engineer",
             "Technical Office Engineer"
         ];
 
